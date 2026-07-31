@@ -49,14 +49,14 @@ The results will be stored in `logs/[exp_name]/vtks`. We recommend using ParaVie
 If you find our paper or code helpful, consider citing:
 
 ```bibtex
-@article{wang2025vortex,
-title={Fluid Simulation on Vortex Particle Flow Maps},
-author={Wang, Sinan and Zhou, Junwei and Feng, Fan and Li, Zhiqi and Sun, Yuchen and Chen, Duowen and Turk, Greg and Zhu, Bo},
-journal={ACM Transactions on Graphics (TOG)},
-volume={44},
-number={4},
-pages={1--24},
-year={2025},
-publisher={ACM New York, NY, USA}
+@article{wang2025fluid,
+  title={Fluid Simulation on Vortex Particle Flow Maps},
+  author={Wang, Sinan and Zhou, Junwei and Feng, Fan and Li, Zhiqi and Sun, Yuchen and Chen, Duowen and Turk, Greg and Zhu, Bo},
+  journal={ACM Transactions on Graphics (TOG)},
+  volume={44},
+  number={4},
+  pages={1--24},
+  year={2025},
+  publisher={ACM New York, NY, USA}
 }
 ```
